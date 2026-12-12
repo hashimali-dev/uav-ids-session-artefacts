@@ -1,0 +1,67 @@
+{
+ "dataset": "uavnidd_gcs",
+ "rows": 36796,
+ "classes": [
+  "Bruteforce",
+  "DDoS",
+  "DoS",
+  "FakeLanding",
+  "MITM",
+  "Normal",
+  "Reco",
+  "Reply",
+  "Scanning"
+ ],
+ "groups_per_class": {
+  "Bruteforce": 1,
+  "DDoS": 1,
+  "DoS": 1,
+  "FakeLanding": 1,
+  "MITM": 1,
+  "Normal": 1,
+  "Reco": 1,
+  "Reply": 1,
+  "Scanning": 1
+ },
+ "single_group_classes": [
+  "Bruteforce",
+  "DDoS",
+  "DoS",
+  "FakeLanding",
+  "MITM",
+  "Normal",
+  "Reco",
+  "Reply",
+  "Scanning"
+ ],
+ "lgo_possible": false,
+ "n_features_all": 43,
+ "sklearn": "1.9.1",
+ "numpy": "2.5.3",
+ "pandas": "3.0.5",
+ "config": {
+  "encoding": "utf-8",
+  "label": "Label",
+  "group": "capture",
+  "min_class_rows": 50,
+  "max_rows_per_class": 20000,
+  "exclude": [],
+  "probe_flag_threshold": 0.95,
+  "purge": 20,
+  "seed": 42,
+  "name": "uavnidd_gcs",
+  "csv": "data/uavnidd_gcs_tidy.csv",
+  "feature_sets": {
+   "all": {
+    "drop": []
+   }
+  },
+  "steps": [
+   "probe",
+   "probe_ovr",
+   "cv"
+  ],
+  "drop_duplicate_rows": true,
+  "forward_chaining": true
+ }
+}

@@ -1,0 +1,7 @@
+config,fold,n_features,n_dropped,dropped,kept
+netA_clean+temp,0,31,14,wlan.duration;wlan.fc.type;time_since_last_packet;iat_mean;iat_std;iat_min;iat_max;pkt_rate;seq_unique_ratio;seq_delta_mean;seq_delta_std;flen_mean;flen_std;ipid_unique_ratio,frame.len;frame.protocols;wlan.frag;llc.type;ip.hdr_len;ip.len;ip.flags;ip.ttl;ip.proto;tcp.ack_raw;tcp.hdr_len;tcp.flags;tcp.window_size;tcp.options;udp.length;data.len;wlan.fc.subtype
+netA_clean+temp,1,31,10,wlan.duration;wlan.fc.type;iat_mean;iat_std;iat_min;iat_max;pkt_rate;seq_unique_ratio;seq_delta_mean;ipid_unique_ratio,frame.len;frame.protocols;wlan.frag;llc.type;ip.hdr_len;ip.len;ip.flags;ip.ttl;ip.proto;tcp.ack_raw;tcp.hdr_len;tcp.flags;tcp.window_size;tcp.options;udp.length;data.len;wlan.fc.subtype;time_since_last_packet;seq_delta_std;flen_mean;flen_std
+netA_clean+temp,2,31,9,wlan.duration;wlan.fc.type;iat_mean;iat_std;iat_min;iat_max;pkt_rate;seq_unique_ratio;seq_delta_mean,frame.len;frame.protocols;wlan.frag;llc.type;ip.hdr_len;ip.len;ip.flags;ip.ttl;ip.proto;tcp.ack_raw;tcp.hdr_len;tcp.flags;tcp.window_size;tcp.options;udp.length;data.len;wlan.fc.subtype;time_since_last_packet;seq_delta_std;flen_mean;flen_std;ipid_unique_ratio
+telT1_clean,0,11,1,height,x_speed;y_speed;z_speed;pitch;roll;yaw;distance;mp_distance_x;mp_distance_y;mp_distance_z
+telT1_clean,1,11,0,,height;x_speed;y_speed;z_speed;pitch;roll;yaw;distance;mp_distance_x;mp_distance_y;mp_distance_z
+telT1_clean,2,11,1,height,x_speed;y_speed;z_speed;pitch;roll;yaw;distance;mp_distance_x;mp_distance_y;mp_distance_z

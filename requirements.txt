@@ -1,0 +1,8 @@
+numpy>=2.0
+pandas>=2.2
+scikit-learn>=1.9
+xgboost>=3.4
+torch>=2.15
+imbalanced-learn>=0.14
+shap>=0.54
+matplotlib>=3.8

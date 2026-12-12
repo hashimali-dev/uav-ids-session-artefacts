@@ -1,0 +1,59 @@
+classes dropped (fewer than min_class_rows): {'Reconnassiance': 6}
+exact duplicate rows removed before analysis: 11591 of 860646
+thinning: systematic
+uavnidd_uav: 196418 rows, classes: {'ICMP Flooding': 20000, 'UDP Flooding': 20000, 'BruteForce': 20000, 'MITM': 20000, 'FakeLanding': 20000, 'replay': 20000, 'Jamming': 20000, 'DDoS': 20000, 'De-authentication': 14606, 'Scanning': 9030, 'DoS': 6424, 'Normal': 6358}
+groups per class: {'BruteForce': 1, 'DDoS': 1, 'De-authentication': 7, 'DoS': 2, 'FakeLanding': 1, 'ICMP Flooding': 1, 'Jamming': 1, 'MITM': 1, 'Normal': 3, 'Scanning': 1, 'UDP Flooding': 1, 'replay': 2}
+classes recorded in a single group: ['BruteForce', 'DDoS', 'FakeLanding', 'ICMP Flooding', 'Jamming', 'MITM', 'Scanning', 'UDP Flooding']
+groups holding more than one class: 0 of 22
+exact duplicate rows (all feature columns, any class): 0.0
+duplicate share per class: {'BruteForce': 0.0, 'DDoS': 0.0, 'De-authentication': 0.0, 'DoS': 0.0, 'FakeLanding': 0.0, 'ICMP Flooding': 0.0, 'Jamming': 0.0, 'MITM': 0.0, 'Normal': 0.0, 'Scanning': 0.0, 'UDP Flooding': 0.0, 'replay': 0.0}
+distinct feature vectors carrying more than one label: 0 of 196418
+probe done (6s); top 8:
+                   feature  probe_macro_f1  n_unique  at_or_above_threshold
+       frame.time_relative          0.4944    146652                  False
+radiotap.channel.flags.cck          0.3288    193836                  False
+          radiotap.rxflags          0.3042     55488                  False
+                 frame.len          0.2364       862                  False
+wlan.rsn.capabilities.mfpc          0.2181     57271                  False
+      wlan_radio.start_tsf          0.2153     53020                  False
+              frame.number          0.2143    107469                  False
+          radiotap.mactime          0.2006        78                  False
+one-vs-rest probe, best single feature per class:
+     target_class             feature  f1_class
+           replay frame.time_relative       1.0
+             DDoS frame.time_relative       1.0
+              DoS frame.time_relative       1.0
+       BruteForce frame.time_relative       1.0
+      FakeLanding frame.time_relative       1.0
+    ICMP Flooding frame.time_relative       1.0
+          Jamming frame.time_relative       1.0
+           Normal frame.time_relative       1.0
+             MITM frame.time_relative       1.0
+         Scanning    frame.encap_type       1.0
+De-authentication frame.time_relative       1.0
+     UDP Flooding frame.time_relative       1.0
+leave-group-out possible (every class has >= 3 groups): False
+all: 43 features; duplicate rows 0.000; distinct vectors with more than one label 0 of 196418
+[  221s] all R-CV done
+[  370s] all B-CV done
+[  453s] all FC done
+cleaned: 17 features; duplicate rows 0.296; distinct vectors with more than one label 3698 of 138334
+[  576s] cleaned R-CV done
+[  692s] cleaned B-CV done
+[  748s] cleaned FC done
+cleaned_strict: dropped by content: [('frame.time_delta_displayed', 'unique ratio 0.48'), ('wlan.tag', 'address-like values 0.15'), ('wlan.rsn.capabilities.mfpc', 'unique ratio 0.29'), ('ip.proto', 'address-like values 0.24'), ('ip.ttl', 'address-like values 0.24')]
+cleaned_strict: 12 features; duplicate rows 0.949; distinct vectors with more than one label 265 of 9979
+[  854s] cleaned_strict R-CV done
+[  944s] cleaned_strict B-CV done
+[  989s] cleaned_strict FC done
+protocol                          B-CV     FC   R-CV  gap R-CV minus B-CV
+feature_set    model                                                     
+all            Dummy-stratified  0.083  0.083  0.083               -0.000
+               GBDT              0.997  0.954  1.000                0.003
+               RF                0.947  0.942  1.000                0.052
+cleaned        Dummy-stratified  0.083  0.083  0.083               -0.000
+               GBDT              0.810  0.762  0.884                0.074
+               RF                0.873  0.874  0.884                0.011
+cleaned_strict Dummy-stratified  0.083  0.083  0.083               -0.000
+               GBDT              0.660  0.666  0.678                0.019
+               RF                0.665  0.676  0.686                0.021

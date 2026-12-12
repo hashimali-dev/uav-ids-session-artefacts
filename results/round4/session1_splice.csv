@@ -1,0 +1,97 @@
+host,other_dos,replay,features,inserted,L,inserted_called_replay,host_called_replay,n_train
+9,10,15,per-packet,replay frames (attack change),200,0.69,0.5992958664754205,8197
+9,10,15,per-packet,replay frames (attack change),1000,0.858,0.5992958664754205,8197
+9,10,15,per-packet,DoS frames from another flight (control),200,0.61,0.5992958664754205,8197
+9,10,15,per-packet,DoS frames from another flight (control),1000,0.611,0.5992958664754205,8197
+9,10,15,per-packet + window,replay frames (attack change),200,0.945,0.7733733211631243,8197
+9,10,15,per-packet + window,replay frames (attack change),1000,0.789,0.7733733211631243,8197
+9,10,15,per-packet + window,DoS frames from another flight (control),200,0.765,0.7733733211631243,8197
+9,10,15,per-packet + window,DoS frames from another flight (control),1000,0.804,0.7733733211631243,8197
+9,10,12,per-packet,replay frames (attack change),200,0.03,0.09766592776111618,4467
+9,10,12,per-packet,replay frames (attack change),1000,0.101,0.09766592776111618,4467
+9,10,12,per-packet,DoS frames from another flight (control),200,0.025,0.09766592776111618,4467
+9,10,12,per-packet,DoS frames from another flight (control),1000,0.099,0.09766592776111618,4467
+9,10,12,per-packet + window,replay frames (attack change),200,0.0,0.037032207588994656,4467
+9,10,12,per-packet + window,replay frames (attack change),1000,0.044,0.037032207588994656,4467
+9,10,12,per-packet + window,DoS frames from another flight (control),200,0.0,0.037032207588994656,4467
+9,10,12,per-packet + window,DoS frames from another flight (control),1000,0.029,0.037032207588994656,4467
+9,11,15,per-packet,replay frames (attack change),200,0.77,0.511279175902986,8068
+9,11,15,per-packet,replay frames (attack change),1000,0.7,0.511279175902986,8068
+9,11,15,per-packet,DoS frames from another flight (control),200,0.44,0.511279175902986,8068
+9,11,15,per-packet,DoS frames from another flight (control),1000,0.54,0.511279175902986,8068
+9,11,15,per-packet + window,replay frames (attack change),200,0.23,0.7663319859173295,8068
+9,11,15,per-packet + window,replay frames (attack change),1000,0.299,0.7663319859173295,8068
+9,11,15,per-packet + window,DoS frames from another flight (control),200,0.835,0.7663319859173295,8068
+9,11,15,per-packet + window,DoS frames from another flight (control),1000,0.837,0.7663319859173295,8068
+9,11,12,per-packet,replay frames (attack change),200,0.115,0.11318294432129351,4338
+9,11,12,per-packet,replay frames (attack change),1000,0.178,0.11318294432129351,4338
+9,11,12,per-packet,DoS frames from another flight (control),200,0.055,0.11318294432129351,4338
+9,11,12,per-packet,DoS frames from another flight (control),1000,0.077,0.11318294432129351,4338
+9,11,12,per-packet + window,replay frames (attack change),200,0.0,0.021254400834528623,4338
+9,11,12,per-packet + window,replay frames (attack change),1000,0.086,0.021254400834528623,4338
+9,11,12,per-packet + window,DoS frames from another flight (control),200,0.0,0.021254400834528623,4338
+9,11,12,per-packet + window,DoS frames from another flight (control),1000,0.027,0.021254400834528623,4338
+10,9,15,per-packet,replay frames (attack change),200,0.885,0.6063941299790356,8197
+10,9,15,per-packet,replay frames (attack change),1000,0.853,0.6063941299790356,8197
+10,9,15,per-packet,DoS frames from another flight (control),200,0.64,0.6063941299790356,8197
+10,9,15,per-packet,DoS frames from another flight (control),1000,0.565,0.6063941299790356,8197
+10,9,15,per-packet + window,replay frames (attack change),200,0.93,0.7547169811320755,8197
+10,9,15,per-packet + window,replay frames (attack change),1000,0.799,0.7547169811320755,8197
+10,9,15,per-packet + window,DoS frames from another flight (control),200,0.65,0.7547169811320755,8197
+10,9,15,per-packet + window,DoS frames from another flight (control),1000,0.761,0.7547169811320755,8197
+10,9,12,per-packet,replay frames (attack change),200,0.57,0.11320754716981132,4467
+10,9,12,per-packet,replay frames (attack change),1000,0.104,0.11320754716981132,4467
+10,9,12,per-packet,DoS frames from another flight (control),200,0.06,0.11320754716981132,4467
+10,9,12,per-packet,DoS frames from another flight (control),1000,0.087,0.11320754716981132,4467
+10,9,12,per-packet + window,replay frames (attack change),200,0.195,0.053983228511530396,4467
+10,9,12,per-packet + window,replay frames (attack change),1000,0.044,0.053983228511530396,4467
+10,9,12,per-packet + window,DoS frames from another flight (control),200,0.0,0.053983228511530396,4467
+10,9,12,per-packet + window,DoS frames from another flight (control),1000,0.055,0.053983228511530396,4467
+10,11,15,per-packet,replay frames (attack change),200,0.515,0.44287211740041926,13829
+10,11,15,per-packet,replay frames (attack change),1000,0.484,0.44287211740041926,13829
+10,11,15,per-packet,DoS frames from another flight (control),200,0.465,0.44287211740041926,13829
+10,11,15,per-packet,DoS frames from another flight (control),1000,0.414,0.44287211740041926,13829
+10,11,15,per-packet + window,replay frames (attack change),200,0.17,0.4570230607966457,13829
+10,11,15,per-packet + window,replay frames (attack change),1000,0.138,0.4570230607966457,13829
+10,11,15,per-packet + window,DoS frames from another flight (control),200,0.635,0.4570230607966457,13829
+10,11,15,per-packet + window,DoS frames from another flight (control),1000,0.582,0.4570230607966457,13829
+10,11,12,per-packet,replay frames (attack change),200,0.005,0.09171907756813417,10099
+10,11,12,per-packet,replay frames (attack change),1000,0.17,0.09171907756813417,10099
+10,11,12,per-packet,DoS frames from another flight (control),200,0.05,0.09171907756813417,10099
+10,11,12,per-packet,DoS frames from another flight (control),1000,0.153,0.09171907756813417,10099
+10,11,12,per-packet + window,replay frames (attack change),200,0.0,0.02620545073375262,10099
+10,11,12,per-packet + window,replay frames (attack change),1000,0.004,0.02620545073375262,10099
+10,11,12,per-packet + window,DoS frames from another flight (control),200,0.0,0.02620545073375262,10099
+10,11,12,per-packet + window,DoS frames from another flight (control),1000,0.085,0.02620545073375262,10099
+11,9,15,per-packet,replay frames (attack change),200,0.76,0.4992636229749632,8068
+11,9,15,per-packet,replay frames (attack change),1000,0.71,0.4992636229749632,8068
+11,9,15,per-packet,DoS frames from another flight (control),200,0.53,0.4992636229749632,8068
+11,9,15,per-packet,DoS frames from another flight (control),1000,0.494,0.4992636229749632,8068
+11,9,15,per-packet + window,replay frames (attack change),200,0.44,0.8384879725085911,8068
+11,9,15,per-packet + window,replay frames (attack change),1000,0.287,0.8384879725085911,8068
+11,9,15,per-packet + window,DoS frames from another flight (control),200,0.925,0.8384879725085911,8068
+11,9,15,per-packet + window,DoS frames from another flight (control),1000,0.703,0.8384879725085911,8068
+11,9,12,per-packet,replay frames (attack change),200,0.105,0.13892979872361316,4338
+11,9,12,per-packet,replay frames (attack change),1000,0.108,0.13892979872361316,4338
+11,9,12,per-packet,DoS frames from another flight (control),200,0.055,0.13892979872361316,4338
+11,9,12,per-packet,DoS frames from another flight (control),1000,0.094,0.13892979872361316,4338
+11,9,12,per-packet + window,replay frames (attack change),200,0.0,0.019636720667648502,4338
+11,9,12,per-packet + window,replay frames (attack change),1000,0.0,0.019636720667648502,4338
+11,9,12,per-packet + window,DoS frames from another flight (control),200,0.0,0.019636720667648502,4338
+11,9,12,per-packet + window,DoS frames from another flight (control),1000,0.019,0.019636720667648502,4338
+11,10,15,per-packet,replay frames (attack change),200,0.515,0.4104074619538537,13829
+11,10,15,per-packet,replay frames (attack change),1000,0.529,0.4104074619538537,13829
+11,10,15,per-packet,DoS frames from another flight (control),200,0.39,0.4104074619538537,13829
+11,10,15,per-packet,DoS frames from another flight (control),1000,0.437,0.4104074619538537,13829
+11,10,15,per-packet + window,replay frames (attack change),200,0.105,0.593519882179676,13829
+11,10,15,per-packet + window,replay frames (attack change),1000,0.296,0.593519882179676,13829
+11,10,15,per-packet + window,DoS frames from another flight (control),200,0.575,0.593519882179676,13829
+11,10,15,per-packet + window,DoS frames from another flight (control),1000,0.436,0.593519882179676,13829
+11,10,12,per-packet,replay frames (attack change),200,0.055,0.11438389788905252,10099
+11,10,12,per-packet,replay frames (attack change),1000,0.048,0.11438389788905252,10099
+11,10,12,per-packet,DoS frames from another flight (control),200,0.07,0.11438389788905252,10099
+11,10,12,per-packet,DoS frames from another flight (control),1000,0.046,0.11438389788905252,10099
+11,10,12,per-packet + window,replay frames (attack change),200,0.0,0.044673539518900345,10099
+11,10,12,per-packet + window,replay frames (attack change),1000,0.0,0.044673539518900345,10099
+11,10,12,per-packet + window,DoS frames from another flight (control),200,0.0,0.044673539518900345,10099
+11,10,12,per-packet + window,DoS frames from another flight (control),1000,0.0,0.044673539518900345,10099

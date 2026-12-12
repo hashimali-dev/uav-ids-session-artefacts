@@ -1,0 +1,5 @@
+features,L,mean_diff,positive
+per-packet,200,0.13541666666666666,10/12
+per-packet,1000,0.10216666666666667,12/12
+per-packet + window,200,-0.11416666666666668,3/12
+per-packet + window,1000,-0.12933333333333333,3/12

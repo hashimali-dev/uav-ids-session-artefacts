@@ -1,0 +1,138 @@
+{
+ "dataset": "uavnidd_uav_blocks",
+ "rows": 196418,
+ "classes": [
+  "BruteForce",
+  "DDoS",
+  "De-authentication",
+  "DoS",
+  "FakeLanding",
+  "ICMP Flooding",
+  "Jamming",
+  "MITM",
+  "Normal",
+  "Scanning",
+  "UDP Flooding",
+  "replay"
+ ],
+ "groups_per_class": {
+  "BruteForce": 1,
+  "DDoS": 1,
+  "De-authentication": 7,
+  "DoS": 2,
+  "FakeLanding": 1,
+  "ICMP Flooding": 1,
+  "Jamming": 1,
+  "MITM": 1,
+  "Normal": 3,
+  "Scanning": 1,
+  "UDP Flooding": 1,
+  "replay": 2
+ },
+ "single_group_classes": [
+  "BruteForce",
+  "DDoS",
+  "FakeLanding",
+  "ICMP Flooding",
+  "Jamming",
+  "MITM",
+  "Scanning",
+  "UDP Flooding"
+ ],
+ "lgo_possible": false,
+ "n_features_all": 43,
+ "sklearn": "1.9.1",
+ "numpy": "2.5.3",
+ "pandas": "3.0.5",
+ "config": {
+  "name": "uavnidd_uav_blocks",
+  "csv": "data/uavnidd_uav_tidy.csv",
+  "encoding": "utf-8",
+  "label": "Label",
+  "group": "capture",
+  "min_class_rows": 50,
+  "max_rows_per_class": 20000,
+  "exclude": [],
+  "feature_sets": {
+   "all": {
+    "drop": []
+   },
+   "cleaned": {
+    "drop": [
+     "frame.number",
+     "frame.time_epoch",
+     "frame.time_relative",
+     "radiotap.mactime",
+     "radiotap.timestamp.ts",
+     "wlan_radio.start_tsf",
+     "wlan_radio.timestamp",
+     "wlan.seq",
+     "tcp.ack",
+     "wlan.bssid",
+     "ip.src",
+     "ip.dst",
+     "udp.srcport",
+     "udp.dstport",
+     "frame.encap_type",
+     "radiotap.length",
+     "radiotap.present.tsft",
+     "radiotap.vendor_oui",
+     "radiotap.rxflags",
+     "radiotap.channel.flags.cck",
+     "radiotap.channel.flags.ofdm",
+     "radiotap.channel.freq",
+     "radiotap.datarate",
+     "wlan_radio.frequency",
+     "wlan_radio.phy",
+     "radiotap.dbm_antsignal",
+     "wlan_radio.signal_dbm"
+    ]
+   },
+   "cleaned_strict": {
+    "drop": [
+     "frame.number",
+     "frame.time_epoch",
+     "frame.time_relative",
+     "radiotap.mactime",
+     "radiotap.timestamp.ts",
+     "wlan_radio.start_tsf",
+     "wlan_radio.timestamp",
+     "wlan.seq",
+     "tcp.ack",
+     "wlan.bssid",
+     "ip.src",
+     "ip.dst",
+     "udp.srcport",
+     "udp.dstport",
+     "frame.encap_type",
+     "radiotap.length",
+     "radiotap.present.tsft",
+     "radiotap.vendor_oui",
+     "radiotap.rxflags",
+     "radiotap.channel.flags.cck",
+     "radiotap.channel.flags.ofdm",
+     "radiotap.channel.freq",
+     "radiotap.datarate",
+     "wlan_radio.frequency",
+     "wlan_radio.phy",
+     "radiotap.dbm_antsignal",
+     "wlan_radio.signal_dbm"
+    ],
+    "drop_by_content": {
+     "max_address_share": 0.01,
+     "max_unique_ratio": 0.05
+    }
+   }
+  },
+  "probe_flag_threshold": 0.95,
+  "purge": 20,
+  "seed": 42,
+  "steps": [
+   "cv"
+  ],
+  "drop_duplicate_rows": true,
+  "forward_chaining": true,
+  "thinning": "blocks",
+  "n_blocks": 20
+ }
+}

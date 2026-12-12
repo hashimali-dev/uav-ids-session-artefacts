@@ -1,0 +1,451 @@
+target_class,feature,f1_class
+Brute-Force,frame.encap_type,0.5027522635011825
+Brute-Force,frame.len,0.8244469042287541
+Brute-Force,frame.number,0.5471888397207904
+Brute-Force,frame.time_delta_displayed,0.4039121657885678
+Brute-Force,frame.time_epoch,0.3606625222218996
+Brute-Force,frame.time_relative,1.0
+Brute-Force,radiotap.channel.flags.cck,0.7702333924198056
+Brute-Force,radiotap.channel.flags.ofdm,0.22433526589449476
+Brute-Force,radiotap.channel.freq,0.22588325236882834
+Brute-Force,radiotap.datarate,0.26165058475746994
+Brute-Force,radiotap.dbm_antsignal,0.23024646286708564
+Brute-Force,radiotap.length,0.29697417111117547
+Brute-Force,radiotap.mactime,0.29697417111117547
+Brute-Force,radiotap.present.tsft,0.21827949927778373
+Brute-Force,radiotap.rxflags,0.5240361530258315
+Brute-Force,radiotap.timestamp.ts,0.21795445665237279
+Brute-Force,radiotap.vendor_oui,0.21790883839385916
+Brute-Force,wlan.duration,0.21796871563259218
+Brute-Force,wlan.fc.moredata,0.3366333640004854
+Brute-Force,wlan.fc.pwrmgt,0.23496132847067797
+Brute-Force,wlan.fc.type,0.21797059195129537
+Brute-Force,wlan.fc.retry,0.24451273950507807
+Brute-Force,wlan.fc.subtype,0.22652124745622687
+Brute-Force,wlan.fcs.bad_checksum,0.498869030098929
+Brute-Force,wlan.seq,0.4000812289427227
+Brute-Force,wlan_radio.data_rate,0.27470155141310587
+Brute-Force,wlan_radio.end_tsf,0.27987200004221024
+Brute-Force,eapol.keydes.replay_counter,0.246226526879689
+Brute-Force,arp,0.24621649795168693
+Brute-Force,ip.dst,0.2521773607802985
+Brute-Force,ip.proto,0.5304569709335686
+Brute-Force,ip.src,0.5388668003096938
+Brute-Force,ip.ttl,0.5372019106530741
+Brute-Force,data.len,0.25982055167000195
+Brute-Force,icmpv6.mldr.nb_mcast_records,0.2379620343628251
+Brute-Force,udp.dstport,0.9518877886164592
+Brute-Force,udp.srcport,0.11149322965618846
+Brute-Force,udp.length,0.056849900240908566
+Brute-Force,nbns,0.05809752323047286
+Brute-Force,nbss.continuation_data,0.21806684118025715
+Brute-Force,dns,0.001096611334014818
+Brute-Force,http.connection,0.0020948645298370554
+Brute-Force,http.content_length,0.0
+Brute-Force,http.content_type,0.17431567479231921
+Brute-Force,http.last_modified,0.0021945404585981413
+DDoS,frame.encap_type,0.47613542701793576
+DDoS,frame.len,0.47597577326346663
+DDoS,frame.number,0.4238146809546959
+DDoS,frame.time_delta_displayed,0.3705848700954514
+DDoS,frame.time_epoch,0.3872826459869687
+DDoS,frame.time_relative,0.6852165153905636
+DDoS,radiotap.channel.flags.cck,0.3344597234371586
+DDoS,radiotap.channel.flags.ofdm,0.22056933680088994
+DDoS,radiotap.channel.freq,0.2219747618250402
+DDoS,radiotap.datarate,0.2617235468744192
+DDoS,radiotap.dbm_antsignal,0.24024601562444814
+DDoS,radiotap.length,0.2700203778137684
+DDoS,radiotap.mactime,0.2700203778137684
+DDoS,radiotap.present.tsft,0.21877706008454786
+DDoS,radiotap.rxflags,0.710733983842602
+DDoS,radiotap.timestamp.ts,0.21797625918474303
+DDoS,radiotap.vendor_oui,0.21790883839385916
+DDoS,wlan.duration,0.2179905208665029
+DDoS,wlan.fc.moredata,0.33726890887167305
+DDoS,wlan.fc.pwrmgt,0.23493802119090973
+DDoS,wlan.fc.type,0.21791609328781908
+DDoS,wlan.fc.retry,0.24412171893540738
+DDoS,wlan.fc.subtype,0.226975228339051
+DDoS,wlan.fcs.bad_checksum,0.33283338077867536
+DDoS,wlan.seq,0.38595820066178793
+DDoS,wlan_radio.data_rate,0.2713363301861098
+DDoS,wlan_radio.end_tsf,0.2764437512952399
+DDoS,eapol.keydes.replay_counter,0.24438124479511356
+DDoS,arp,0.2449083929378159
+DDoS,ip.dst,0.25394230506703225
+DDoS,ip.proto,0.3115939161363225
+DDoS,ip.src,0.34747523032914956
+DDoS,ip.ttl,0.3473906597617471
+DDoS,data.len,0.25980949369938794
+DDoS,icmpv6.mldr.nb_mcast_records,0.23795016269975666
+DDoS,udp.dstport,0.2685640784165562
+DDoS,udp.srcport,0.22872847117987768
+DDoS,udp.length,0.21917329881576214
+DDoS,nbns,0.2191540849752907
+DDoS,nbss.continuation_data,0.21806684118025715
+DDoS,dns,0.21796464803733145
+DDoS,http.connection,0.2179444606474244
+DDoS,http.content_length,0.17431567479231921
+DDoS,http.content_type,0.17431567479231921
+DDoS,http.last_modified,0.21794564801915728
+De-authentication,frame.encap_type,0.694027118257748
+De-authentication,frame.len,0.6940134823422625
+De-authentication,frame.number,0.69401384327678
+De-authentication,frame.time_delta_displayed,0.5960076236893388
+De-authentication,frame.time_epoch,0.5997127644489378
+De-authentication,frame.time_relative,0.7439520301655228
+De-authentication,radiotap.channel.flags.cck,0.5022096472070507
+De-authentication,radiotap.channel.flags.ofdm,0.22428886985602042
+De-authentication,radiotap.channel.freq,0.22695824540769927
+De-authentication,radiotap.datarate,0.2617325488400319
+De-authentication,radiotap.dbm_antsignal,0.22939717076213442
+De-authentication,radiotap.length,0.2967202664603726
+De-authentication,radiotap.mactime,0.2967202664603726
+De-authentication,radiotap.present.tsft,0.21932086189537697
+De-authentication,radiotap.rxflags,0.5357535122801057
+De-authentication,radiotap.timestamp.ts,0.21801987115926438
+De-authentication,radiotap.vendor_oui,0.21790883839385916
+De-authentication,wlan.duration,0.21803413504070795
+De-authentication,wlan.fc.moredata,0.47820986297749013
+De-authentication,wlan.fc.pwrmgt,0.23496132847067797
+De-authentication,wlan.fc.type,0.21797059195129537
+De-authentication,wlan.fc.retry,0.24451273950507807
+De-authentication,wlan.fc.subtype,0.2269751476865484
+De-authentication,wlan.fcs.bad_checksum,0.4106841313797096
+De-authentication,wlan.seq,0.6197947158635143
+De-authentication,wlan_radio.data_rate,0.2854210523776618
+De-authentication,wlan_radio.end_tsf,0.2800643083461226
+De-authentication,eapol.keydes.replay_counter,0.24635406516878908
+De-authentication,arp,0.24621679469184538
+De-authentication,ip.dst,0.2538663183319947
+De-authentication,ip.proto,0.31159485561306227
+De-authentication,ip.src,0.34747326918869936
+De-authentication,ip.ttl,0.34738872784902
+De-authentication,data.len,0.25983355054611723
+De-authentication,icmpv6.mldr.nb_mcast_records,0.2379739110075557
+De-authentication,udp.dstport,0.26856531524463506
+De-authentication,udp.srcport,0.22872847761584764
+De-authentication,udp.length,0.21917329480253142
+De-authentication,nbns,0.21915407977756293
+De-authentication,nbss.continuation_data,0.21806684118025715
+De-authentication,dns,0.21796346073031952
+De-authentication,http.connection,0.21794445838225246
+De-authentication,http.content_length,0.17431567479231921
+De-authentication,http.content_type,0.17431567479231921
+De-authentication,http.last_modified,0.2179456459480849
+DoS,frame.encap_type,1.0
+DoS,frame.len,0.9919265650086979
+DoS,frame.number,0.9997250656066464
+DoS,frame.time_delta_displayed,0.47876398061617653
+DoS,frame.time_epoch,1.0
+DoS,frame.time_relative,1.0
+DoS,radiotap.channel.flags.cck,0.5577722347188084
+DoS,radiotap.channel.flags.ofdm,0.13246152880177858
+DoS,radiotap.channel.freq,0.1802702104150004
+DoS,radiotap.datarate,0.26153864949705813
+DoS,radiotap.dbm_antsignal,0.2121851342253777
+DoS,radiotap.length,0.28129837046678363
+DoS,radiotap.mactime,0.28129837046678363
+DoS,radiotap.present.tsft,0.21445169312877513
+DoS,radiotap.rxflags,0.43079918621889995
+DoS,radiotap.timestamp.ts,0.00268170510846558
+DoS,radiotap.vendor_oui,0.21790883839385916
+DoS,wlan.duration,0.002680129434756564
+DoS,wlan.fc.moredata,0.478206514696846
+DoS,wlan.fc.pwrmgt,0.799892121431028
+DoS,wlan.fc.type,0.005282634988859071
+DoS,wlan.fc.retry,0.9979491117203537
+DoS,wlan.fc.subtype,0.5164429601493759
+DoS,wlan.fcs.bad_checksum,0.416556078512296
+DoS,wlan.seq,0.38595820066178793
+DoS,wlan_radio.data_rate,0.28480829754475456
+DoS,wlan_radio.end_tsf,0.27631185898799654
+DoS,eapol.keydes.replay_counter,0.24467527878899684
+DoS,arp,0.24541904093678707
+DoS,ip.dst,0.25394230506703225
+DoS,ip.proto,0.3115939161363225
+DoS,ip.src,0.34747523032914956
+DoS,ip.ttl,0.3473906597617471
+DoS,data.len,0.5487944257185777
+DoS,icmpv6.mldr.nb_mcast_records,0.7998680923867598
+DoS,udp.dstport,0.2685640784165562
+DoS,udp.srcport,0.22872847117987768
+DoS,udp.length,0.21917329881576214
+DoS,nbns,0.2191540849752907
+DoS,nbss.continuation_data,0.21806684118025715
+DoS,dns,0.21796464803733145
+DoS,http.connection,0.2179444606474244
+DoS,http.content_length,0.17431567479231921
+DoS,http.content_type,0.17431567479231921
+DoS,http.last_modified,0.21794564801915728
+Ewil Twin,frame.encap_type,0.47405886773296435
+Ewil Twin,frame.len,0.4743479089697674
+Ewil Twin,frame.number,0.38921762395742576
+Ewil Twin,frame.time_delta_displayed,0.3620922688105781
+Ewil Twin,frame.time_epoch,0.3749915010298228
+Ewil Twin,frame.time_relative,0.9383313587841944
+Ewil Twin,radiotap.channel.flags.cck,0.5875822394921607
+Ewil Twin,radiotap.channel.flags.ofdm,0.08544313887195648
+Ewil Twin,radiotap.channel.freq,0.10722913096566611
+Ewil Twin,radiotap.datarate,0.14034833822328857
+Ewil Twin,radiotap.dbm_antsignal,0.11955546382338238
+Ewil Twin,radiotap.length,0.1263138288215669
+Ewil Twin,radiotap.mactime,0.1263138288215669
+Ewil Twin,radiotap.present.tsft,0.0911135153428197
+Ewil Twin,radiotap.rxflags,0.41438118175660216
+Ewil Twin,radiotap.timestamp.ts,0.004320699747037726
+Ewil Twin,radiotap.vendor_oui,0.11560107654613969
+Ewil Twin,wlan.duration,0.004315202449415924
+Ewil Twin,wlan.fc.moredata,0.272380240721498
+Ewil Twin,wlan.fc.pwrmgt,0.12520986440355125
+Ewil Twin,wlan.fc.type,0.11563571438710736
+Ewil Twin,wlan.fc.retry,0.13063003010820481
+Ewil Twin,wlan.fc.subtype,0.12069898506606472
+Ewil Twin,wlan.fcs.bad_checksum,0.4704329414429186
+Ewil Twin,wlan.seq,0.3598449829771496
+Ewil Twin,wlan_radio.data_rate,0.15414327616469287
+Ewil Twin,wlan_radio.end_tsf,0.1457943855621016
+Ewil Twin,eapol.keydes.replay_counter,0.12700385769377417
+Ewil Twin,arp,0.1350435456812596
+Ewil Twin,ip.dst,0.1352207376162156
+Ewil Twin,ip.proto,0.1600927979383167
+Ewil Twin,ip.src,0.783817977452683
+Ewil Twin,ip.ttl,0.783397020510019
+Ewil Twin,data.len,0.49035882049395774
+Ewil Twin,icmpv6.mldr.nb_mcast_records,0.12691481368756713
+Ewil Twin,udp.dstport,0.14438628897110317
+Ewil Twin,udp.srcport,0.5533474481087043
+Ewil Twin,udp.length,0.1162138354521215
+Ewil Twin,nbns,0.11623850512273286
+Ewil Twin,nbss.continuation_data,0.11566884464078134
+Ewil Twin,dns,0.11563238452985347
+Ewil Twin,http.connection,0.11562105662173394
+Ewil Twin,http.content_length,0.11559308536183024
+Ewil Twin,http.content_type,0.11559308536183024
+Ewil Twin,http.last_modified,0.11562172267732088
+Fake Landing,frame.encap_type,0.49180025031809294
+Fake Landing,frame.len,0.7422519951320842
+Fake Landing,frame.number,0.43982798246091903
+Fake Landing,frame.time_delta_displayed,0.37495359054865524
+Fake Landing,frame.time_epoch,0.3318075952170439
+Fake Landing,frame.time_relative,0.9890038836415187
+Fake Landing,radiotap.channel.flags.cck,0.44909943260372465
+Fake Landing,radiotap.channel.flags.ofdm,0.1378983118442535
+Fake Landing,radiotap.channel.freq,0.18113521213195144
+Fake Landing,radiotap.datarate,0.2615596384995514
+Fake Landing,radiotap.dbm_antsignal,0.23121914137918925
+Fake Landing,radiotap.length,0.28847661186973206
+Fake Landing,radiotap.mactime,0.28847661186973206
+Fake Landing,radiotap.present.tsft,0.21525169178370457
+Fake Landing,radiotap.rxflags,0.4241677976633321
+Fake Landing,radiotap.timestamp.ts,0.0026820974112466258
+Fake Landing,radiotap.vendor_oui,0.21790883839385916
+Fake Landing,wlan.duration,0.002680300006218829
+Fake Landing,wlan.fc.moredata,0.33308239112448795
+Fake Landing,wlan.fc.pwrmgt,0.23496152273714177
+Fake Landing,wlan.fc.type,0.21795968921618664
+Fake Landing,wlan.fc.retry,0.2445129644972457
+Fake Landing,wlan.fc.subtype,0.22598791368003432
+Fake Landing,wlan.fcs.bad_checksum,0.4936273353159198
+Fake Landing,wlan.seq,0.3997262656046282
+Fake Landing,wlan_radio.data_rate,0.27163457715174755
+Fake Landing,wlan_radio.end_tsf,0.2767473792796517
+Fake Landing,eapol.keydes.replay_counter,0.24466612788113268
+Fake Landing,arp,0.2454218776161698
+Fake Landing,ip.dst,0.8431612053487749
+Fake Landing,ip.proto,0.3055951587072355
+Fake Landing,ip.src,0.34440426448207334
+Fake Landing,ip.ttl,0.3410104331914668
+Fake Landing,data.len,0.2595366268962538
+Fake Landing,icmpv6.mldr.nb_mcast_records,0.23793004674522106
+Fake Landing,udp.dstport,0.2685640784165562
+Fake Landing,udp.srcport,0.22736328984017407
+Fake Landing,udp.length,0.03522495840090916
+Fake Landing,nbns,0.033978327705731996
+Fake Landing,nbss.continuation_data,0.009735583690133838
+Fake Landing,dns,0.003190827426891754
+Fake Landing,http.connection,0.0014967833555623283
+Fake Landing,http.content_length,0.17431567479231921
+Fake Landing,http.content_type,0.17431567479231921
+Fake Landing,http.last_modified,0.0014967334927784765
+MITM,frame.encap_type,0.26886215099830624
+MITM,frame.len,0.2690859736798704
+MITM,frame.number,0.5638078483142838
+MITM,frame.time_delta_displayed,0.21071608255520163
+MITM,frame.time_epoch,0.21826227048948552
+MITM,frame.time_relative,0.5000126463794474
+MITM,radiotap.channel.flags.cck,0.795419352235104
+MITM,radiotap.channel.flags.ofdm,0.06115089211994248
+MITM,radiotap.channel.freq,0.0570160479748145
+MITM,radiotap.datarate,0.07269649082399487
+MITM,radiotap.dbm_antsignal,0.06624761047981566
+MITM,radiotap.length,0.11592817525564447
+MITM,radiotap.mactime,0.11592505407126671
+MITM,radiotap.present.tsft,0.05927889928502541
+MITM,radiotap.rxflags,0.4765543482427487
+MITM,radiotap.timestamp.ts,0.004278016570999308
+MITM,radiotap.vendor_oui,0.059509191516184314
+MITM,wlan.duration,0.004268965342662656
+MITM,wlan.fc.moredata,0.1461078441800246
+MITM,wlan.fc.pwrmgt,0.06461546054242709
+MITM,wlan.fc.type,0.059527554104776635
+MITM,wlan.fc.retry,0.06750696827205951
+MITM,wlan.fc.subtype,0.06221518668827698
+MITM,wlan.fcs.bad_checksum,0.2665635514416155
+MITM,wlan.seq,0.1976776603890536
+MITM,wlan_radio.data_rate,0.08015386871059069
+MITM,wlan_radio.end_tsf,0.0791378237702416
+MITM,eapol.keydes.replay_counter,0.0685760472014602
+MITM,arp,0.07003617251872223
+MITM,ip.dst,0.06997295883466217
+MITM,ip.proto,0.08249882996579286
+MITM,ip.src,0.4863483774462158
+MITM,ip.ttl,0.4877871352731288
+MITM,data.len,0.2780734278006876
+MITM,icmpv6.mldr.nb_mcast_records,0.06551149632206141
+MITM,udp.dstport,0.074874730324162
+MITM,udp.srcport,0.3859595873529296
+MITM,udp.length,0.0597948307052775
+MITM,nbns,0.05981856257749568
+MITM,nbss.continuation_data,0.001988073930240056
+MITM,dns,0.05952578814853439
+MITM,http.connection,0.05951978379978682
+MITM,http.content_length,0.047606266380004814
+MITM,http.content_type,0.0595056613050909
+MITM,http.last_modified,0.05952013699183549
+Normal,frame.encap_type,1.0
+Normal,frame.len,0.6599498708083288
+Normal,frame.number,0.4310773620339992
+Normal,frame.time_delta_displayed,0.3254546028927622
+Normal,frame.time_epoch,0.344933091195621
+Normal,frame.time_relative,1.0
+Normal,radiotap.channel.flags.cck,0.4953563302943279
+Normal,radiotap.channel.flags.ofdm,0.10790162107830288
+Normal,radiotap.channel.freq,0.19955968863653314
+Normal,radiotap.datarate,0.42129057625139454
+Normal,radiotap.dbm_antsignal,0.22162601723028913
+Normal,radiotap.length,0.24868319485607526
+Normal,radiotap.mactime,0.24868319485607526
+Normal,radiotap.present.tsft,0.17928151450367955
+Normal,radiotap.rxflags,0.5573595556333716
+Normal,radiotap.timestamp.ts,0.2180416738976962
+Normal,radiotap.vendor_oui,0.0011990010113700773
+Normal,wlan.duration,0.2179250924367082
+Normal,wlan.fc.moredata,0.3333212615265456
+Normal,wlan.fc.pwrmgt,0.2349612980931187
+Normal,wlan.fc.type,0.217926992505416
+Normal,wlan.fc.retry,0.24451259217744062
+Normal,wlan.fc.subtype,0.2252158915535638
+Normal,wlan.fcs.bad_checksum,0.48886464272206115
+Normal,wlan.seq,0.40000827632496094
+Normal,wlan_radio.data_rate,0.9205175790307795
+Normal,wlan_radio.end_tsf,0.8687329639300705
+Normal,eapol.keydes.replay_counter,0.8480481537066463
+Normal,arp,0.8882507424024642
+Normal,ip.dst,0.21890914981521187
+Normal,ip.proto,0.4582178014025423
+Normal,ip.src,0.4653470069179956
+Normal,ip.ttl,0.4635021274661744
+Normal,data.len,0.2522303082578459
+Normal,icmpv6.mldr.nb_mcast_records,0.23494125000868324
+Normal,udp.dstport,0.44991432630629635
+Normal,udp.srcport,0.22830587675083502
+Normal,udp.length,0.21870140699056856
+Normal,nbns,0.21872880357674598
+Normal,nbss.continuation_data,0.2179239016669305
+Normal,dns,0.13081383567372779
+Normal,http.connection,0.21792266228615698
+Normal,http.content_length,0.17431567479231921
+Normal,http.content_type,0.0001999500124968758
+Normal,http.last_modified,0.21792384955509797
+Replay,frame.encap_type,0.4176649491153538
+Replay,frame.len,0.41798275125791423
+Replay,frame.number,0.3780681923067388
+Replay,frame.time_delta_displayed,0.1527922569502416
+Replay,frame.time_epoch,0.18332278711823138
+Replay,frame.time_relative,1.0
+Replay,radiotap.channel.flags.cck,0.7726808423366353
+Replay,radiotap.channel.flags.ofdm,0.08250389382114241
+Replay,radiotap.channel.freq,0.09240934963950014
+Replay,radiotap.datarate,0.12052943756066122
+Replay,radiotap.dbm_antsignal,0.115801700095607
+Replay,radiotap.length,0.21890841927111615
+Replay,radiotap.mactime,0.21890841927111615
+Replay,radiotap.present.tsft,0.0989071281529707
+Replay,radiotap.rxflags,0.6907354963033845
+Replay,radiotap.timestamp.ts,0.002540951846062262
+Replay,radiotap.vendor_oui,0.0990772165287404
+Replay,wlan.duration,0.0025380212465074725
+Replay,wlan.fc.moredata,0.2362557575558447
+Replay,wlan.fc.pwrmgt,0.1073909740435078
+Replay,wlan.fc.type,0.09910716473538853
+Replay,wlan.fc.retry,0.11208581298956599
+Replay,wlan.fc.subtype,0.10348656389004798
+Replay,wlan.fcs.bad_checksum,0.4143957506281426
+Replay,wlan.seq,0.3142385575376081
+Replay,wlan_radio.data_rate,0.12173771247086576
+Replay,wlan_radio.end_tsf,0.12423730707431532
+Replay,eapol.keydes.replay_counter,0.11192858419332896
+Replay,arp,0.11214653189882906
+Replay,ip.dst,0.11674898656390584
+Replay,ip.proto,0.1458559737280249
+Replay,ip.src,0.16450924767201258
+Replay,ip.ttl,0.16446484166935021
+Replay,data.len,0.11967353096041215
+Replay,icmpv6.mldr.nb_mcast_records,0.10886743155081505
+Replay,udp.dstport,0.12403151031143322
+Replay,udp.srcport,0.10434208181806884
+Replay,udp.length,0.0996907126787969
+Replay,nbns,0.0996813874310902
+Replay,nbss.continuation_data,0.09915269731677127
+Replay,dns,0.09910428557202992
+Replay,http.connection,0.09909449214888437
+Replay,http.content_length,0.09907030796048809
+Replay,http.content_type,0.09907145930489625
+Replay,http.last_modified,0.09909506812225974
+Scanning,frame.encap_type,0.5027471340626128
+Scanning,frame.len,0.662397447531377
+Scanning,frame.number,0.43661255982804337
+Scanning,frame.time_delta_displayed,0.3299211355006576
+Scanning,frame.time_epoch,0.4205440627014406
+Scanning,frame.time_relative,1.0
+Scanning,radiotap.channel.flags.cck,0.531728076619487
+Scanning,radiotap.channel.flags.ofdm,0.1177138436542247
+Scanning,radiotap.channel.freq,0.1761874925952169
+Scanning,radiotap.datarate,0.7881885140688345
+Scanning,radiotap.dbm_antsignal,0.14624693234583094
+Scanning,radiotap.length,0.2775261303954063
+Scanning,radiotap.mactime,0.2775261303954063
+Scanning,radiotap.present.tsft,0.1563380561121761
+Scanning,radiotap.rxflags,0.524561587999649
+Scanning,radiotap.timestamp.ts,0.17427566601233696
+Scanning,radiotap.vendor_oui,0.21790883839385916
+Scanning,wlan.duration,0.17428873096281544
+Scanning,wlan.fc.moredata,0.3332852116525256
+Scanning,wlan.fc.pwrmgt,0.23496132847067797
+Scanning,wlan.fc.type,0.21795969172139734
+Scanning,wlan.fc.retry,0.24450050772132137
+Scanning,wlan.fc.subtype,0.2269638075080415
+Scanning,wlan.fcs.bad_checksum,0.45771699590150183
+Scanning,wlan.seq,0.39996283575976377
+Scanning,wlan_radio.data_rate,1.0
+Scanning,wlan_radio.end_tsf,1.0
+Scanning,eapol.keydes.replay_counter,0.24450349651838796
+Scanning,arp,0.24441570697663054
+Scanning,ip.dst,0.14335947525070897
+Scanning,ip.proto,0.445420867168213
+Scanning,ip.src,0.45206808935652987
+Scanning,ip.ttl,0.450671081090098
+Scanning,data.len,0.24990671217986232
+Scanning,icmpv6.mldr.nb_mcast_records,0.23495301553512818
+Scanning,udp.dstport,0.42641763435115915
+Scanning,udp.srcport,0.2281795541310506
+Scanning,udp.length,0.21856605928380973
+Scanning,nbns,0.2186805102219526
+Scanning,nbss.continuation_data,0.044872873548396676
+Scanning,dns,0.0439459049394116
+Scanning,http.connection,0.17430770194233677
+Scanning,http.content_length,0.17431567479231921
+Scanning,http.content_type,0.17431567479231921
+Scanning,http.last_modified,0.17430888927597202

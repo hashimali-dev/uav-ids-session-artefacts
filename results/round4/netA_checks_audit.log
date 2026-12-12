@@ -1,0 +1,12 @@
+netA_checks: 33102 rows, classes: {'Replay': 12006, 'DoS attack': 11671, 'benign': 9425}
+groups per class: {'DoS attack': 3, 'Replay': 4, 'benign': 9}
+classes recorded in a single group: []
+groups holding more than one class: 0 of 16
+exact duplicate rows (all feature columns, any class): 0.0032
+duplicate share per class: {'DoS attack': 0.0, 'Replay': 0.0, 'benign': 0.0}
+distinct feature vectors carrying more than one label: 105 of 32997
+probe done (0s); top 8:
+Empty DataFrame
+Columns: [feature, probe_macro_f1, n_unique, at_or_above_threshold]
+Index: []
+leave-group-out possible (every class has >= 3 groups): True

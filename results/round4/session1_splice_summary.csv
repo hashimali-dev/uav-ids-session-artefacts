@@ -1,0 +1,9 @@
+features,L,inserted,n,inserted_called_replay,min,max,host_called_replay
+per-packet,200,DoS frames from another flight (control),12,0.28250000000000003,0.025,0.64,0.3115501306766416
+per-packet,200,replay frames (attack change),12,0.41791666666666666,0.005,0.885,0.3115501306766416
+per-packet,1000,DoS frames from another flight (control),12,0.30141666666666667,0.046,0.611,0.3115501306766416
+per-packet,1000,replay frames (attack change),12,0.40358333333333335,0.048,0.858,0.3115501306766416
+per-packet + window,200,DoS frames from another flight (control),12,0.36541666666666667,0.0,0.925,0.3655198959627331
+per-packet + window,200,replay frames (attack change),12,0.25125000000000003,0.0,0.945,0.3655198959627331
+per-packet + window,1000,DoS frames from another flight (control),12,0.3615,0.0,0.837,0.3655198959627331
+per-packet + window,1000,replay frames (attack change),12,0.23216666666666666,0.0,0.799,0.3655198959627331

@@ -1,0 +1,70 @@
+{
+ "name": "netA_checks",
+ "csv": "data/netA_tidy.csv",
+ "label": "class",
+ "group": "cap",
+ "exclude": [],
+ "feature_sets": {
+  "all": {
+   "drop": [
+    "iat_mean",
+    "iat_std",
+    "iat_min",
+    "iat_max",
+    "pkt_rate",
+    "seq_unique_ratio",
+    "seq_delta_mean",
+    "seq_delta_std",
+    "flen_mean",
+    "flen_std",
+    "ipid_unique_ratio"
+   ]
+  },
+  "cleaned": {
+   "drop": [
+    "iat_mean",
+    "iat_std",
+    "iat_min",
+    "iat_max",
+    "pkt_rate",
+    "seq_unique_ratio",
+    "seq_delta_mean",
+    "seq_delta_std",
+    "flen_mean",
+    "flen_std",
+    "ipid_unique_ratio",
+    "wlan.seq",
+    "ip.id",
+    "ip.src",
+    "ip.dst",
+    "tcp.srcport",
+    "tcp.dstport",
+    "tcp.seq_raw",
+    "udp.srcport",
+    "udp.dstport",
+    "data.data"
+   ]
+  },
+  "all+temporal": {
+   "drop": []
+  },
+  "cleaned+temporal": {
+   "drop": [
+    "wlan.seq",
+    "ip.id",
+    "ip.src",
+    "ip.dst",
+    "tcp.srcport",
+    "tcp.dstport",
+    "tcp.seq_raw",
+    "udp.srcport",
+    "udp.dstport",
+    "data.data"
+   ]
+  }
+ },
+ "probe_flag_threshold": 0.95,
+ "purge": 20,
+ "seed": 42,
+ "steps": []
+}

@@ -1,0 +1,17 @@
+class,cap,rows
+DoS attack,9,7688
+DoS attack,10,1927
+DoS attack,11,2056
+Replay,12,6141
+Replay,13,2645
+Replay,14,809
+Replay,15,2411
+benign,0,1217
+benign,1,1668
+benign,2,373
+benign,3,971
+benign,4,846
+benign,5,541
+benign,6,1135
+benign,7,2481
+benign,8,193

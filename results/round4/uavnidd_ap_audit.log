@@ -1,0 +1,57 @@
+classes dropped (fewer than min_class_rows): {'Reconnaissance': 40}
+exact duplicate rows removed before analysis: 97 of 631316
+thinning: systematic
+uavnidd_ap: 163575 rows, classes: {'Normal': 20000, 'Scanning': 20000, 'De-authentication': 20000, 'Brute-Force': 20000, 'DoS': 20000, 'DDoS': 20000, 'Fake Landing': 20000, 'Ewil Twin': 10034, 'Replay': 8525, 'MITM': 5016}
+groups per class: {'Brute-Force': 1, 'DDoS': 2, 'De-authentication': 2, 'DoS': 1, 'Ewil Twin': 1, 'Fake Landing': 2, 'MITM': 1, 'Normal': 3, 'Replay': 1, 'Scanning': 1}
+classes recorded in a single group: ['Brute-Force', 'DoS', 'Ewil Twin', 'MITM', 'Replay', 'Scanning']
+groups holding more than one class: 0 of 15
+exact duplicate rows (all feature columns, any class): 0.0
+duplicate share per class: {'Brute-Force': 0.0, 'DDoS': 0.0, 'De-authentication': 0.0, 'DoS': 0.0, 'Ewil Twin': 0.0, 'Fake Landing': 0.0, 'MITM': 0.0, 'Normal': 0.0, 'Replay': 0.0, 'Scanning': 0.0}
+distinct feature vectors carrying more than one label: 0 of 163575
+probe done (4s); top 8:
+                   feature  probe_macro_f1  n_unique  at_or_above_threshold
+       frame.time_relative          0.5805     24096                  False
+          radiotap.rxflags          0.3883    116541                  False
+          frame.encap_type          0.3507        78                  False
+                 frame.len          0.3324     20024                  False
+              frame.number          0.3166     63476                  False
+radiotap.channel.flags.cck          0.2950    109870                  False
+      wlan_radio.data_rate          0.2206       105                  False
+          frame.time_epoch          0.2175     34174                  False
+one-vs-rest probe, best single feature per class:
+     target_class                    feature  f1_class
+         Scanning        frame.time_relative    1.0000
+           Normal        frame.time_relative    1.0000
+           Replay        frame.time_relative    1.0000
+      Brute-Force        frame.time_relative    1.0000
+              DoS           frame.time_epoch    1.0000
+     Fake Landing        frame.time_relative    0.9890
+        Ewil Twin        frame.time_relative    0.9383
+             MITM radiotap.channel.flags.cck    0.7954
+De-authentication        frame.time_relative    0.7440
+             DDoS           radiotap.rxflags    0.7107
+leave-group-out possible (every class has >= 3 groups): False
+all: 45 features; duplicate rows 0.000; distinct vectors with more than one label 0 of 163575
+[  165s] all R-CV done
+[  269s] all B-CV done
+[  325s] all FC done
+cleaned: 21 features; duplicate rows 0.539; distinct vectors with more than one label 2333 of 75349
+[  396s] cleaned R-CV done
+[  468s] cleaned B-CV done
+[  502s] cleaned FC done
+cleaned_strict: dropped by content: [('frame.len', 'unique ratio 0.12'), ('frame.time_delta_displayed', 'unique ratio 0.22'), ('ip.proto', 'address-like values 0.34'), ('ip.ttl', 'address-like values 0.33'), ('data.len', 'address-like values 0.09')]
+cleaned_strict: 16 features; duplicate rows 0.994; distinct vectors with more than one label 59 of 922
+[  560s] cleaned_strict R-CV done
+[  622s] cleaned_strict B-CV done
+[  656s] cleaned_strict FC done
+protocol                          B-CV     FC   R-CV  gap R-CV minus B-CV
+feature_set    model                                                     
+all            Dummy-stratified  0.100  0.100  0.100               -0.000
+               GBDT              0.880  0.734  1.000                0.120
+               RF                0.979  0.986  1.000                0.021
+cleaned        Dummy-stratified  0.100  0.100  0.100               -0.000
+               GBDT              0.868  0.868  0.885                0.018
+               RF                0.877  0.879  0.889                0.012
+cleaned_strict Dummy-stratified  0.100  0.100  0.100               -0.000
+               GBDT              0.536  0.531  0.575                0.038
+               RF                0.550  0.531  0.571                0.022

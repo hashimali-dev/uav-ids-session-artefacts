@@ -1,0 +1,25 @@
+{
+ "encoding": "utf-8",
+ "label": "Label",
+ "group": "capture",
+ "min_class_rows": 50,
+ "max_rows_per_class": 20000,
+ "exclude": [],
+ "probe_flag_threshold": 0.95,
+ "purge": 20,
+ "seed": 42,
+ "name": "uavnidd_gcs",
+ "csv": "data/uavnidd_gcs_tidy.csv",
+ "feature_sets": {
+  "all": {
+   "drop": []
+  }
+ },
+ "steps": [
+  "probe",
+  "probe_ovr",
+  "cv"
+ ],
+ "drop_duplicate_rows": true,
+ "forward_chaining": true
+}

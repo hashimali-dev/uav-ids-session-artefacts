@@ -1,0 +1,39 @@
+classes dropped (fewer than min_class_rows): {'Reconnassiance': 6}
+exact duplicate rows removed before analysis: 11591 of 860646
+thinning: blocks
+uavnidd_uav_blocks: 196418 rows, classes: {'ICMP Flooding': 20000, 'UDP Flooding': 20000, 'BruteForce': 20000, 'MITM': 20000, 'FakeLanding': 20000, 'replay': 20000, 'Jamming': 20000, 'DDoS': 20000, 'De-authentication': 14606, 'Scanning': 9030, 'DoS': 6424, 'Normal': 6358}
+groups per class: {'BruteForce': 1, 'DDoS': 1, 'De-authentication': 7, 'DoS': 2, 'FakeLanding': 1, 'ICMP Flooding': 1, 'Jamming': 1, 'MITM': 1, 'Normal': 3, 'Scanning': 1, 'UDP Flooding': 1, 'replay': 2}
+classes recorded in a single group: ['BruteForce', 'DDoS', 'FakeLanding', 'ICMP Flooding', 'Jamming', 'MITM', 'Scanning', 'UDP Flooding']
+groups holding more than one class: 0 of 22
+exact duplicate rows (all feature columns, any class): 0.0
+duplicate share per class: {'BruteForce': 0.0, 'DDoS': 0.0, 'De-authentication': 0.0, 'DoS': 0.0, 'FakeLanding': 0.0, 'ICMP Flooding': 0.0, 'Jamming': 0.0, 'MITM': 0.0, 'Normal': 0.0, 'Scanning': 0.0, 'UDP Flooding': 0.0, 'replay': 0.0}
+distinct feature vectors carrying more than one label: 0 of 196418
+probe done (0s); top 8:
+Empty DataFrame
+Columns: [feature, probe_macro_f1, n_unique, at_or_above_threshold]
+Index: []
+leave-group-out possible (every class has >= 3 groups): False
+all: 43 features; duplicate rows 0.000; distinct vectors with more than one label 0 of 196418
+[  153s] all R-CV done
+[  309s] all B-CV done
+[  386s] all FC done
+cleaned: 17 features; duplicate rows 0.296; distinct vectors with more than one label 3785 of 138223
+[  518s] cleaned R-CV done
+[  636s] cleaned B-CV done
+[  694s] cleaned FC done
+cleaned_strict: dropped by content: [('frame.time_delta_displayed', 'unique ratio 0.48'), ('wlan.tag', 'address-like values 0.15'), ('wlan.rsn.capabilities.mfpc', 'unique ratio 0.29'), ('ip.proto', 'address-like values 0.24'), ('ip.ttl', 'address-like values 0.24')]
+cleaned_strict: 12 features; duplicate rows 0.950; distinct vectors with more than one label 248 of 9738
+[  814s] cleaned_strict R-CV done
+[  926s] cleaned_strict B-CV done
+[  987s] cleaned_strict FC done
+protocol                          B-CV     FC   R-CV  gap R-CV minus B-CV
+feature_set    model                                                     
+all            Dummy-stratified  0.083  0.083  0.083               -0.000
+               GBDT              0.991  0.951  1.000                0.009
+               RF                0.947  0.942  1.000                0.053
+cleaned        Dummy-stratified  0.083  0.083  0.083               -0.000
+               GBDT              0.851  0.781  0.886                0.036
+               RF                0.873  0.876  0.884                0.011
+cleaned_strict Dummy-stratified  0.083  0.083  0.083               -0.000
+               GBDT              0.656  0.669  0.677                0.022
+               RF                0.660  0.670  0.685                0.025

@@ -1,0 +1,10 @@
+test,config,values
+S1 DoS-vs-replay leave-flight-out,clean,0.4990;0.5273
+S1 DoS-vs-replay leave-flight-out,clean+temp,0.4931;0.4798
+S1 DoS-vs-replay leave-flight-out,temp_only,0.4902;0.4742
+"train S1, replay recall on other-session flights 2,3",clean,0.7083;0.7802
+"train S1, replay recall on other-session flights 2,3",clean+temp,0.1508;0.1945
+binary LCO single feature depth-3,iat_std,0.8965;0.9692;0.9155
+binary LCO single feature depth-3,iat_max,0.8984;0.9631;0.9102
+binary LCO single feature depth-3,pkt_rate,0.8322;0.9643;0.8248
+binary LCO single feature depth-3,iat_mean,0.8322;0.9643;0.8248

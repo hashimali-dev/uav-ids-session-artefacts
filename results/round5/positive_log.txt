@@ -1,0 +1,21 @@
+[   54s] netA_clean+temp fold 0: dummy_most_frequent=0.097, dummy_stratified=0.308, GBDT_clean=0.639, GBDT_single_most_flight_identifying=0.574, B1_flight_invariance_filter=0.388, B1_control_random_drop_mean20=0.635, B2_flight_balanced_weights=0.634
+[  138s] netA_clean+temp fold 1: dummy_most_frequent=0.112, dummy_stratified=0.289, GBDT_clean=0.620, GBDT_single_most_flight_identifying=0.517, B1_flight_invariance_filter=0.567, B1_control_random_drop_mean20=0.614, B2_flight_balanced_weights=0.592
+[  232s] netA_clean+temp fold 2: dummy_most_frequent=0.113, dummy_stratified=0.314, GBDT_clean=0.681, GBDT_single_most_flight_identifying=0.738, B1_flight_invariance_filter=0.672, B1_control_random_drop_mean20=0.690, B2_flight_balanced_weights=0.685
+[  247s] telT1_clean fold 0: dummy_most_frequent=0.241, dummy_stratified=0.316, GBDT_clean=0.357, GBDT_single_most_flight_identifying=0.215, B1_flight_invariance_filter=0.386, B1_control_random_drop_mean20=0.354, B2_flight_balanced_weights=0.346
+[  263s] telT1_clean fold 1: dummy_most_frequent=0.314, dummy_stratified=0.280, GBDT_clean=0.292, GBDT_single_most_flight_identifying=0.249, B1_flight_invariance_filter=0.292, B1_control_random_drop_mean20=0.292, B2_flight_balanced_weights=0.295
+[  278s] telT1_clean fold 2: dummy_most_frequent=0.235, dummy_stratified=0.323, GBDT_clean=0.458, GBDT_single_most_flight_identifying=0.540, B1_flight_invariance_filter=0.498, B1_control_random_drop_mean20=0.435, B2_flight_balanced_weights=0.415
+             config                               method   mean     sd           per_fold  diff_vs_clean  folds_higher  improvement
+0   netA_clean+temp        B1_control_random_drop_mean20  0.646  0.039  0.635;0.614;0.690         -0.000             1        False
+1   netA_clean+temp          B1_flight_invariance_filter  0.542  0.144  0.388;0.567;0.672         -0.104             0        False
+2   netA_clean+temp           B2_flight_balanced_weights  0.637  0.047  0.634;0.592;0.685         -0.010             1        False
+3   netA_clean+temp                           GBDT_clean  0.647  0.031  0.639;0.620;0.681          0.000             0        False
+4   netA_clean+temp  GBDT_single_most_flight_identifying  0.610  0.114  0.574;0.517;0.738         -0.037             1        False
+5   netA_clean+temp                  dummy_most_frequent  0.107  0.009  0.097;0.112;0.113         -0.539             0        False
+6   netA_clean+temp                     dummy_stratified  0.304  0.013  0.308;0.289;0.314         -0.343             0        False
+7       telT1_clean        B1_control_random_drop_mean20  0.360  0.072  0.354;0.292;0.435         -0.009             0        False
+8       telT1_clean          B1_flight_invariance_filter  0.392  0.103  0.386;0.292;0.498          0.023             2         True
+9       telT1_clean           B2_flight_balanced_weights  0.352  0.060  0.346;0.295;0.415         -0.017             1        False
+10      telT1_clean                           GBDT_clean  0.369  0.084  0.357;0.292;0.458          0.000             0        False
+11      telT1_clean  GBDT_single_most_flight_identifying  0.335  0.179  0.215;0.249;0.540         -0.034             1        False
+12      telT1_clean                  dummy_most_frequent  0.263  0.044  0.241;0.314;0.235         -0.106             1        False
+13      telT1_clean                     dummy_stratified  0.307  0.023  0.316;0.280;0.323         -0.063             0        False
